@@ -58,6 +58,10 @@ Les tests de fonctionnement ont été effectués avec **GODOT ENGINE v3.6.x**.
 
 <img width="1566" height="870" alt="image" src="https://github.com/user-attachments/assets/2a3332c8-24fa-41d6-9b21-666dcbbe595a" />
 
+### Le projet ouvert dans GODOT ENGINE 
+
+<img width="1566" height="895" alt="image" src="https://github.com/user-attachments/assets/945e6599-6005-4b53-a59f-116f50a5711a" />
+
 ## CRÉDITS
 
 Un grand merci à :
