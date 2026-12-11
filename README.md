@@ -37,6 +37,8 @@ Les tests de fonctionnement ont été effectués avec **GODOT ENGINE v3.6.x**.
 
 ## Captures d'écran
 
+<img width="1499" height="703" alt="image" src="https://github.com/user-attachments/assets/4218e35c-5914-4246-9b74-a10d93cfcb32" />
+
 ### Menu principal
 
 <img width="1873" height="945" alt="Menu principal" src="https://github.com/user-attachments/assets/94865f8c-13d2-48da-be5b-aa11e7b0a867" />
