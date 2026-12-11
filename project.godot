@@ -1,0 +1,45 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=4
+
+_global_script_classes=[ {
+"base": "Reference",
+"class": "AWShapeCatalog",
+"language": "GDScript",
+"path": "res://shape_catalog.gd"
+}, {
+"base": "Control",
+"class": "AWShapeExplorer",
+"language": "GDScript",
+"path": "res://shape_explorer.gd"
+}, {
+"base": "Reference",
+"class": "AWVM",
+"language": "GDScript",
+"path": "res://aw_vm.gd"
+} ]
+_global_script_class_icons={
+"AWShapeCatalog": "",
+"AWShapeExplorer": "",
+"AWVM": ""
+}
+
+[application]
+
+config/name="Another World (Godot 3)"
+run/main_scene="res://Main.tscn"
+
+[display]
+
+window/size/width=1500
+window/size/height=660
+
+[rendering]
+
+environment/default_clear_color=Color( 0, 0, 0, 1 )
