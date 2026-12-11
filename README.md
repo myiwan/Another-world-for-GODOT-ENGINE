@@ -10,7 +10,6 @@ Cette version enrichit le projet original avec plusieurs fonctionnalités dédi�
 
 - **Débogueur** : permet d'analyser l'exécution des scripts du jeu et d'utiliser des points d'arrêt (*breakpoints*).
 - **Explorateur de formes** : permet de parcourir et d'examiner les différentes formes graphiques utilisées dans le jeu.
-    Cet outil peut également être utilisé de manière autonome, indépendamment de l'interpréteur principal, en ouvrant directement le fichier **explorateur_aw.html.** 
 - **Visualisation des buffers** : affichage des quatre buffers graphiques du jeu.
 
 ## FICHIERS DE DONNÉES
@@ -37,27 +36,27 @@ Les tests de fonctionnement ont été effectués avec **GODOT ENGINE v3.6.x**.
 
 ## Captures d'écran
 
-<img width="1499" height="703" alt="image" src="https://github.com/user-attachments/assets/4218e35c-5914-4246-9b74-a10d93cfcb32" />
-
 ### Menu principal
 
-<img width="1873" height="945" alt="Menu principal" src="https://github.com/user-attachments/assets/94865f8c-13d2-48da-be5b-aa11e7b0a867" />
+<img width="1499" height="703" alt="image" src="https://github.com/user-attachments/assets/dac16390-e9b4-40b9-a8bb-e7054ca27012" />
 
 ### Jeu avec le débogueur et les quatre buffers
 
-<img width="1873" height="945" alt="Jeu avec débogueur et buffers" src="https://github.com/user-attachments/assets/4084f217-a984-425e-bac8-42bf4e0f5fef" />
+<img width="1558" height="713" alt="image" src="https://github.com/user-attachments/assets/41d8e48e-cf20-4adb-a721-e3f5849463f7" />
 
 ### Explorateur de formes
 
-<img width="1873" height="945" alt="Explorateur de formes" src="https://github.com/user-attachments/assets/98070fa1-dda5-44fa-b7cb-66a30f43cb9f" />
+<img width="1566" height="870" alt="image" src="https://github.com/user-attachments/assets/1f6f355e-1fcf-4de8-a427-db69fd0a466c" />
+
 
 ### Explorateur de formes avec point d'arrêt (adresse 0x2267)
 
-<img width="1879" height="959" alt="Explorateur de formes avec point d'arrêt" src="https://github.com/user-attachments/assets/ea5269a6-7b42-4f45-b086-d499731ebe76" />
+<img width="1566" height="870" alt="image" src="https://github.com/user-attachments/assets/dcd013cc-8bd7-45a0-aad6-484c79fa0d3c" />
+
 
 ### Débogueur avec le point d'arrêt (adresse 0x2267)
 
-<img width="1879" height="959" alt="Débogueur avec point d'arrêt" src="https://github.com/user-attachments/assets/368011c6-c7cf-4d29-9fd1-7a953b3a01e8" />
+<img width="1566" height="870" alt="image" src="https://github.com/user-attachments/assets/2a3332c8-24fa-41d6-9b21-666dcbbe595a" />
 
 ## CRÉDITS
 
