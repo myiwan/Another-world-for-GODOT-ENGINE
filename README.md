@@ -19,8 +19,7 @@ Les fichiers de données originaux du jeu ne pouvant pas être librement distrib
 
 Cette opération peut être réalisée à l'aide du script **extract_data.py** présent dans ce projet.
 
-Le script prend en entrée une archive contenant les fichiers de données du jeu et génère un fichier JavaScript (`.js`) qui doit être intégré à la page HTML principale.
-
+Le script prend en entrée une archive contenant les fichiers de données du jeu et génère un répertoire contenant les données du jeu.
 **Important :**
 
 - L'archive contenant les fichiers de données du jeu doit obligatoirement être au format **.zip**.
