@@ -16,7 +16,7 @@ Cette version enrichit le projet original avec plusieurs fonctionnalités dédi�
 
 Les fichiers de données originaux du jeu ne pouvant pas être librement distribués, vous devrez extraire et convertir les fichiers à partir de votre propre copie du jeu.
 
-Cette opération peut être réalisée à l'aide du script **extract_data.py** présent dans ce projet.
+Cette opération peut être réalisée à l'aide du script **export_data.py** présent dans ce projet.
 
 Le script prend en entrée une archive contenant les fichiers de données du jeu et génère un répertoire contenant les données du jeu.
 **Important :**
