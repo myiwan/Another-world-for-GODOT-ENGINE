@@ -11,6 +11,7 @@ Cette version enrichit le projet original avec plusieurs fonctionnalités dédi�
 - **Débogueur** : permet d'analyser l'exécution des scripts du jeu et d'utiliser des points d'arrêt (*breakpoints*).
 - **Explorateur de formes** : permet de parcourir et d'examiner les différentes formes graphiques utilisées dans le jeu.
 - **Visualisation des buffers** : affichage des quatre buffers graphiques du jeu.
+- **Explorateur de scripts** : En cours de coonstruction. 
 
 ## FICHIERS DE DONNÉES
 
@@ -84,3 +85,5 @@ You should have received a copy of the GNU General Public License along with thi
 ---
 
 ## DISCLAIMER
+
+The original game data files are protected by the copyrights of their respective owners and are not distributed with this project.
