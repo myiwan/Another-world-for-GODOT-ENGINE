@@ -27,7 +27,7 @@ Le script prend en entrée une archive contenant les fichiers de données du jeu
 
 Les fichiers de données peuvent être convertis à l'aide de la commande suivante :
 
-python3 extract_data.py another_world_pc.zip data
+python3 export_data.py another_world_pc.zip data
 
 ## CONFIGURATION REQUISE
 
