@@ -12,6 +12,17 @@ Cette version enrichit le projet original avec plusieurs fonctionnalités dédi�
 - **Explorateur de formes** : permet de parcourir et d'examiner les différentes formes graphiques utilisées dans le jeu.
 - **Visualisation des buffers** : affichage des quatre buffers graphiques du jeu.
 - **Explorateur de scripts** :  permet de parcourir et d'examiner les différents scripts de niveaux utilisés dans le jeu. Des points d'arrêts peuvent être poser. voir plus bas pour les scripts de niveau.
+- 
+### Scripts des niveaux
+
+Le projet comprend également les fichiers sources **.asm** correspondant aux scripts des différents niveaux.
+
+Ces scripts ont été désassemblés à l'aide de l'outil **disasm.cpp**, développé par Grégory Montoir mais **modifié** pour corriger un problème lié aux variables dans **drawshape(..)**
+
+Ce programme corrigé est également fourni dans ce projet.
+
+[Consulter le code source original de disasm.cpp](https://github.com/cyxx/rawgl/tree/master/tools/disasm)
+
 
 ## FICHIERS DE DONNÉES
 
