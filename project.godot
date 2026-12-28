@@ -9,6 +9,16 @@
 config_version=4
 
 _global_script_classes=[ {
+"base": "Control",
+"class": "AWScriptExplorer",
+"language": "GDScript",
+"path": "res://script_explorer.gd"
+}, {
+"base": "Control",
+"class": "AWScriptGraphView",
+"language": "GDScript",
+"path": "res://script_graph.gd"
+}, {
 "base": "Reference",
 "class": "AWShapeCatalog",
 "language": "GDScript",
@@ -25,6 +35,8 @@ _global_script_classes=[ {
 "path": "res://aw_vm.gd"
 } ]
 _global_script_class_icons={
+"AWScriptExplorer": "",
+"AWScriptGraphView": "",
 "AWShapeCatalog": "",
 "AWShapeExplorer": "",
 "AWVM": ""
