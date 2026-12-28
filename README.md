@@ -11,7 +11,7 @@ Cette version enrichit le projet original avec plusieurs fonctionnalités dédi�
 - **Débogueur** : permet d'analyser l'exécution des scripts du jeu et d'utiliser des points d'arrêt (*breakpoints*).
 - **Explorateur de formes** : permet de parcourir et d'examiner les différentes formes graphiques utilisées dans le jeu.
 - **Visualisation des buffers** : affichage des quatre buffers graphiques du jeu.
-- **Explorateur de scripts** : En cours de coonstruction. 
+- **Explorateur de scripts** :  
 
 ## FICHIERS DE DONNÉES
 
@@ -54,6 +54,7 @@ Les tests de fonctionnement ont été effectués avec **GODOT ENGINE v3.6.x**.
 
 <img width="1566" height="870" alt="image" src="https://github.com/user-attachments/assets/dcd013cc-8bd7-45a0-aad6-484c79fa0d3c" />
 
+### Explorateur de scripts
 
 ### Débogueur avec le point d'arrêt (adresse 0x2267)
 
