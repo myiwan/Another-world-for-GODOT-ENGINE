@@ -57,8 +57,9 @@ Les tests de fonctionnement ont été effectués avec **GODOT ENGINE v3.6.x**.
 
 ### Explorateur de scripts
 
-<img width="1510" height="692" alt="image" src="https://github.com/user-attachments/assets/c32da135-462b-4447-88be-8254e8adbe53" />
+<img width="1874" height="1057" alt="image" src="https://github.com/user-attachments/assets/f32c70aa-db96-439b-b3d7-1908dd90e2d8" />
 
+### Explorateur de scripts avec point d'arrêt (adresse 
 
 ### Débogueur avec le point d'arrêt (adresse 0x2267)
 
