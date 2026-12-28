@@ -39,7 +39,8 @@ Les tests de fonctionnement ont été effectués avec **GODOT ENGINE v3.6.x**.
 
 ### Menu principal
 
-<img width="1499" height="703" alt="image" src="https://github.com/user-attachments/assets/dac16390-e9b4-40b9-a8bb-e7054ca27012" />
+<img width="1510" height="692" alt="image" src="https://github.com/user-attachments/assets/fe0ed188-7667-492e-aa92-ecc6cb835c1c" />
+
 
 ### Jeu avec le débogueur et les quatre buffers
 
